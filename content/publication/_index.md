@@ -43,7 +43,6 @@ sections:
         1. <u>A. J. Dominic</u>, <u>B. Cham</u>, <u>AMC</u>˚. "[UGME: A python package for non-Markovian protein folding dynamics.](https://arxiv.org/abs/2610.14234)" *arXiv*:2610.14234 (2026)
         1. R. Almaraz\*, A. P. Tews\*, <u>T. Sayer</u>\*, J. Toole, K. Wang, M. Ahmadi, D. Wright, E. M. Miller, R. Nazemi, S. Ki, S. Maldonado, <u>AMC</u>, J. B. Sambur˚. "[Giant band gap renormalization dictates current–voltage behavior of 2D semiconductor electrodes.](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003526/v2)" *ChemRxiv*:15003526 (2026)
         1. <u>T. Sayer</u>\*, <u>E. H. Fink</u>\*, <u>Z. R. Wiethorn</u>, D. R. Williams, <u>A. J. Dominic</u>, L. Guerrieri, Y. Ji, V. Policht, J. Ogilvie, G. Schlau-Cohen, A. Krummel, <u>AMC</u>˚. "[Short-lived memory in multidimensional spectra encodes full signal evolution.](https://arxiv.org/abs/2603.29814)" *arXiv*:2603.29814 (2026)
-        1. <u>T. Sayer</u>, <u>AMC</u>˚. "[Data-driven, non-Markovian modelling of weather in the presence of non-stationary, non-Gaussian, and heteroskedastic climate dynamics.](https://arxiv.org/abs/2603.00259)" *arXiv*:2603.00259 (2026)
         1. N. M. Tubman˚, C. J. N. Coveney, C.-E. Hsu, <u>AMC</u>, M. R. Filip, J. B. Neaton, Z. Li, V. Vlcek, A. M. Alvertis˚. "[Phonon-mediated electron attraction in SrTiO3 via the generalized Fröhlich and deformation potential mechanisms.](https://arxiv.org/abs/2501.17230)" *arXiv*:2501.17230 (2025)
         1. <u>Z. R. Wiethorn</u>, K. Hunter, <u>AMC</u>˚, T. Zuehlsdorff˚. "[Symmetry breaking fluctuations split the porphyrin Q bands.](https://arxiv.org/abs/2411.02687)" *arXiv*:2411.02687 (2024)
 
@@ -51,6 +50,7 @@ sections:
 
         #### 2026
 
+        1. <u>T. Sayer</u>, <u>AMC</u>˚. "[Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics.](https://doi.org/10.1073/pnas.2608142123)" *Proc. Natl. Acad. Sci. U.S.A.*, 123, e2608142123 (2026)
         1. T. J. Krogmeier\*, <u>P. Venkatesh</u>\*, M. Z. Fahrenbruch, A. W. Schlimgen, <u>AMC</u>˚, K. Head-Marsden˚. "[Designing robust molecular spins for quantum technologies with theoretical chemistry.](https://doi.org/10.1016/bs.arcc.2026.09.002)" *Annu. Rep. Comput. Chem.*, 22, 63–114 (2026)
         1. <u>T. Li</u>, <u>AMC</u>˚. "[Hidden gauge freedom in complex-pole hierarchical equations of motion.](https://doi.org/10.1103/bpq6-bydh)" *Phys. Rev. Lett.*, 137, 190405 (2026)
         1. <u>T. Li</u>, <u>P. Venkatesh</u>, Q. Shi˚, <u>AMC</u>˚. "[For molecular polaritons, disorder and phonon timescales control the activation of dark states in the thermodynamic limit.](https://pubs.acs.org/doi/10.1021/acs.jpclett.6c02068)" *J. Phys. Chem. Lett.*, 17, 11453 (2026)
