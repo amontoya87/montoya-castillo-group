@@ -50,10 +50,10 @@ news_count: 5
 # Recent publications: edit by hand, same format as content/publication/_index.md.
 # <u>…</u> underlines group members at CU Boulder.
 recent_publications:
+  - 'C. J. N. Coveney, N. M. Tubman˚, C.-E. Hsu, <u>AMC</u>, M. R. Filip, J. B. Neaton, Z. Li, V. Vlcek, A. M. Alvertis˚. "[Phonon-mediated electron attraction in SrTiO<sub>3</sub> via the generalized Fröhlich and deformation potential mechanisms.](https://doi.org/10.1103/2yjs-1mff)" *Phys. Rev. B*, accepted (2026)'
   - '<u>T. Sayer</u>, <u>AMC</u>˚. "[Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics.](https://doi.org/10.1073/pnas.2608142123)" *Proc. Natl. Acad. Sci. U.S.A.*, 123, e2608142123 (2026)'
   - 'T. J. Krogmeier\*, <u>P. Venkatesh</u>\*, M. Z. Fahrenbruch, A. W. Schlimgen, <u>AMC</u>˚, K. Head-Marsden˚. "[Designing robust molecular spins for quantum technologies with theoretical chemistry.](https://doi.org/10.1016/bs.arcc.2026.09.002)" *Annu. Rep. Comput. Chem.*, 22, 63–114 (2026)'
   - '<u>T. Li</u>, <u>AMC</u>˚. "[Hidden gauge freedom in complex-pole hierarchical equations of motion.](https://doi.org/10.1103/bpq6-bydh)" *Phys. Rev. Lett.*, 137, 190405 (2026)'
-  - '<u>T. Li</u>, <u>P. Venkatesh</u>, Q. Shi˚, <u>AMC</u>˚. "[For molecular polaritons, disorder and phonon timescales control the activation of dark states in the thermodynamic limit.](https://pubs.acs.org/doi/10.1021/acs.jpclett.6c02068)" *J. Phys. Chem. Lett.*, 17, 11453 (2026)'
 
 join_band:
   image: flatirons-snowy-trail.jpg
